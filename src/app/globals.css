@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #001F3F;
+  --color-brand-black: #000000;
+  --color-brand-white: #FFFFFF;
+  --color-brand-gray: #F5F5F5;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui;
+  --font-serif: "Playfair Display", ui-serif, Georgia;
+  
+  --letter-spacing-widest: 0.25em;
+}
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 255, 255, 255;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+  font-family: var(--font-sans), sans-serif;
+}
+
+@layer components {
+  .nav-link {
+    @apply text-[10px] font-medium tracking-[0.2em] uppercase hover:opacity-70 transition-opacity;
+  }
+  
+  .btn-primary {
+    @apply bg-black text-white px-10 py-3 rounded-full text-xs font-semibold uppercase tracking-widest hover:bg-neutral-800 transition-all duration-300;
+  }
+
+  .btn-outline {
+    @apply border border-black text-black px-10 py-3 rounded-full text-xs font-semibold uppercase tracking-widest hover:bg-black hover:text-white transition-all duration-300;
+  }
+
+  .section-title {
+    @apply text-2xl md:text-3xl font-bold text-center mb-8 uppercase tracking-widest;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 md:px-8;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
